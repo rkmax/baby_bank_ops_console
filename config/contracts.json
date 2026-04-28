@@ -1,0 +1,16 @@
+{
+  "network": "local-demo",
+  "contracts": {
+    "babyBank": {
+      "sourceRepository": "../baby_bank_foundry_no_toml",
+      "sourcePath": "contracts/baby_bank.sol",
+      "address": "0x0000000000000000000000000000000000000000"
+    },
+    "txOriginExample": {
+      "sourceRepository": "../baby_bank_foundry_no_toml",
+      "sourcePath": "contracts/tx_origin.sol",
+      "address": "0x0000000000000000000000000000000000000000"
+    }
+  }
+}
+
